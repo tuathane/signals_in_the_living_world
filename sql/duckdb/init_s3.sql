@@ -1,0 +1,1 @@
+-- Initialize S3/MinIO access for DuckDB

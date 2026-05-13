@@ -1,0 +1,1 @@
+-- Inspect bronze table contents

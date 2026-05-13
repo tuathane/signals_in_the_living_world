@@ -1,0 +1,8 @@
+name: "living_signals"
+version: "1.0"
+config-version: 2
+profile: "living_signals"
+
+models:
+  living_signals:
+    +materialized: view

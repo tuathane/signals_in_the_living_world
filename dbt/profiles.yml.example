@@ -1,0 +1,6 @@
+living_signals:
+  outputs:
+    dev:
+      type: duckdb
+      path: ":memory:"
+  target: dev
